@@ -6,6 +6,10 @@
   const cookieBar = document.querySelector(".cookie-bar");
   const cookieAccept = document.querySelector("[data-cookie-accept]");
 
+  if (document.querySelector(".hero-cinematic")) {
+    document.body.classList.add("has-cinematic-hero");
+  }
+
   const onScroll = () => {
     if (!header) return;
     header.classList.toggle("scrolled", window.scrollY > 8);

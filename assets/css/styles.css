@@ -285,12 +285,53 @@ h3,
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid transparent;
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
 }
 
 .site-header.scrolled {
   border-bottom-color: var(--line);
   box-shadow: 0 8px 24px rgba(15, 42, 34, 0.04);
+}
+
+body.has-cinematic-hero .site-header:not(.scrolled) {
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+body.has-cinematic-hero .site-header:not(.scrolled) .nav-links a {
+  color: rgba(244, 240, 231, 0.88);
+}
+
+body.has-cinematic-hero .site-header:not(.scrolled) .nav-links a:hover,
+body.has-cinematic-hero .site-header:not(.scrolled) .nav-links a.active {
+  color: var(--ivory);
+  background: rgba(244, 240, 231, 0.1);
+}
+
+body.has-cinematic-hero .site-header:not(.scrolled) .nav-toggle {
+  border-color: rgba(244, 240, 231, 0.35);
+}
+
+body.has-cinematic-hero .site-header:not(.scrolled) .nav-toggle span {
+  background: var(--ivory);
+}
+
+body.has-cinematic-hero .site-header:not(.scrolled) .logo {
+  background: rgba(244, 240, 231, 0.92);
+  padding: 0.35rem 0.55rem;
+  border-radius: var(--radius);
+}
+
+body.has-cinematic-hero .site-header:not(.scrolled) .nav-cta-desktop {
+  background: var(--copper);
+  border-color: var(--copper);
+}
+
+@media (max-width: 920px) {
+  body.has-cinematic-hero .site-header:not(.scrolled) .nav-links {
+    background: rgba(15, 42, 34, 0.96);
+  }
 }
 
 .nav {
@@ -1487,6 +1528,363 @@ h3,
     opacity: 1;
     transform: none;
   }
+}
+
+/* ===== Media & photography system ===== */
+.media-frame {
+  position: relative;
+  overflow: hidden;
+  background: var(--deep-forest);
+}
+
+.media-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.8s var(--ease);
+}
+
+.media-frame:hover img {
+  transform: scale(1.03);
+}
+
+.media-frame.ratio-4x3 {
+  aspect-ratio: 4 / 3;
+}
+
+.media-frame.ratio-16x9 {
+  aspect-ratio: 16 / 9;
+}
+
+.media-frame.ratio-3x4 {
+  aspect-ratio: 3 / 4;
+}
+
+.media-frame.ratio-1x1 {
+  aspect-ratio: 1 / 1;
+}
+
+.media-frame.tall {
+  min-height: 420px;
+}
+
+.media-caption {
+  margin-top: 0.65rem;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+/* Full-bleed cinematic hero */
+.hero-cinematic {
+  position: relative;
+  min-height: min(92vh, 820px);
+  display: grid;
+  align-items: end;
+  color: var(--ivory);
+  overflow: hidden;
+}
+
+.hero-cinematic .hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-cinematic .hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.02);
+  animation: heroKen 18s ease-in-out alternate infinite;
+}
+
+.hero-cinematic .hero-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(105deg, rgba(15, 42, 34, 0.92) 0%, rgba(15, 42, 34, 0.72) 42%, rgba(15, 42, 34, 0.35) 70%, rgba(15, 42, 34, 0.45) 100%),
+    linear-gradient(0deg, rgba(15, 42, 34, 0.55), transparent 45%);
+}
+
+.hero-cinematic .container {
+  position: relative;
+  z-index: 2;
+  padding-block: clamp(5rem, 12vw, 8rem) clamp(3.5rem, 8vw, 5.5rem);
+  max-width: 720px;
+  margin-left: max(1rem, calc((100% - var(--container)) / 2));
+  margin-right: auto;
+}
+
+.hero-cinematic .eyebrow {
+  color: var(--muted-gold);
+}
+
+.hero-cinematic h1 {
+  color: var(--ivory);
+  text-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+
+.hero-cinematic .lead {
+  color: rgba(244, 240, 231, 0.86);
+}
+
+.hero-cinematic .philosophy {
+  background: rgba(15, 42, 34, 0.35);
+  border-left-color: var(--muted-gold);
+  backdrop-filter: blur(6px);
+}
+
+.hero-cinematic .philosophy p {
+  color: var(--ivory);
+}
+
+.hero-cinematic .born-line {
+  color: rgba(244, 240, 231, 0.7);
+}
+
+.hero-cinematic .btn-outline {
+  border-color: rgba(244, 240, 231, 0.55);
+  color: var(--ivory);
+}
+
+.hero-cinematic .btn-outline:hover {
+  background: var(--ivory);
+  color: var(--deep-forest);
+}
+
+@keyframes heroKen {
+  from { transform: scale(1.02) translate3d(0, 0, 0); }
+  to { transform: scale(1.08) translate3d(-1.5%, -1%, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-cinematic .hero-bg img {
+    animation: none;
+  }
+}
+
+/* Page hero with side image */
+.page-hero-media {
+  display: grid;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.page-hero-media .media-frame {
+  min-height: 240px;
+  border-radius: var(--radius);
+}
+
+@media (min-width: 900px) {
+  .page-hero-media {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 2.5rem;
+    align-items: center;
+  }
+
+  .page-hero-media .media-frame {
+    min-height: 360px;
+  }
+}
+
+/* Practice cards with images */
+.practice-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.practice-card .practice-media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--deep-forest);
+}
+
+.practice-card .practice-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease);
+}
+
+.practice-card:hover .practice-media img {
+  transform: scale(1.05);
+}
+
+.practice-card .practice-body {
+  padding: clamp(1.25rem, 2.5vw, 1.75rem);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Mosaic / proof strip */
+.mosaic {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: 1fr 1fr;
+}
+
+.mosaic .media-frame:first-child {
+  grid-column: 1 / -1;
+  aspect-ratio: 16 / 9;
+}
+
+.mosaic .media-frame {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius);
+}
+
+@media (min-width: 900px) {
+  .mosaic {
+    grid-template-columns: 1.4fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1rem;
+    min-height: 480px;
+  }
+
+  .mosaic .media-frame:first-child {
+    grid-column: 1;
+    grid-row: 1 / -1;
+    aspect-ratio: auto;
+    height: 100%;
+  }
+
+  .mosaic .media-frame {
+    aspect-ratio: auto;
+    height: 100%;
+  }
+}
+
+/* Article cards with thumbnails */
+.article-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.article-card .article-media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--deep-forest-soft);
+}
+
+.article-card .article-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease);
+}
+
+.article-card:hover .article-media img {
+  transform: scale(1.04);
+}
+
+.article-card .article-body {
+  padding: 1.35rem 1.4rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Split with image */
+.split-media {
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .split-media {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .split-media.reverse > :first-child {
+    order: 2;
+  }
+}
+
+.image-stack {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.image-stack .media-frame:nth-child(2) {
+  width: 78%;
+  margin-left: auto;
+  margin-top: -18%;
+  box-shadow: var(--shadow-soft);
+  border: 4px solid var(--ivory);
+}
+
+/* Audience cards with images */
+.audience-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.audience-card .audience-media {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.audience-card .audience-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.audience-card .audience-body {
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+/* Founder visual */
+.founder-photo {
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius);
+  overflow: hidden;
+  max-width: 420px;
+}
+
+.founder-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* CTA with background image */
+.cta-band.cta-photo {
+  position: relative;
+  overflow: hidden;
+  background: var(--deep-forest);
+}
+
+.cta-band.cta-photo .cta-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.cta-band.cta-photo .cta-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.28;
+}
+
+.cta-band.cta-photo .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Service cards slight lift */
+.service-card {
+  background: var(--white);
+}
+
+/* Soft inset for page heroes without full bleed */
+.page-hero.has-media::before {
+  opacity: 0.85;
 }
 
 /* Print */
