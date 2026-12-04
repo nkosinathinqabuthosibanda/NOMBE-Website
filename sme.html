@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="Nkosinathi Sibanda, Tinotenda Sibanda" />
+  <title>NOMBE SME | Practical AI for Zimbabwean Businesses</title>
+  <meta name="description" content="AI for Zimbabwean SMEs. Your business doesn't need every new technology. It needs the right opportunities." />
+  <link rel="icon" href="assets/images/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html" aria-label="NOMBE home">
+        <img src="assets/images/logo-nav.png" alt="NOMBE" />
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="sme.html" data-nav>SME</a>
+        <a href="process.html" data-nav>Process</a>
+        <a href="advisory.html" data-nav>Advisory</a>
+        <a href="creative.html" data-nav>Creative</a>
+        <a href="insights.html" data-nav>Insights</a>
+        <a href="about.html" data-nav>About</a>
+        <div class="nav-cta"><a class="btn btn-primary" href="contact.html">Tell Us Your Challenge</a></div>
+      </nav>
+      <a class="btn btn-primary nav-cta-desktop" href="contact.html">Tell Us Your Challenge</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">NOMBE SME</p>
+        <h1>AI for Zimbabwean SMEs</h1>
+        <p class="lead">Your business doesn't need every new technology. It needs the right opportunities.</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>What are you trying to improve?</h2>
+          <p class="lead">Start with the business problem — not the technology. Select what feels closest to your reality.</p>
+        </div>
+        <div class="choice-grid">
+          <button class="choice-card" type="button" data-choice data-result="We can help streamline administration and free up time for higher-value work. Start with a NOMBE AI Business Health Check.">I spend too much time on administration</button>
+          <button class="choice-card" type="button" data-choice data-result="We'll explore customer acquisition, engagement and proposition improvements — with practical AI where it helps.">We need more customers</button>
+          <button class="choice-card" type="button" data-choice data-result="We'll examine enquiry handling, response design and where automation or AI can accelerate customer service.">Customer enquiries take too long</button>
+          <button class="choice-card" type="button" data-choice data-result="Don't automate a bad process. NOMBE Process can help eliminate, simplify and standardize before technology.">Our processes are inefficient</button>
+          <button class="choice-card" type="button" data-choice data-result="The NOMBE AI Business Health Check maps where AI could actually help — Quick Wins, 30–90 Day Priorities and Strategic Opportunities.">I don't know where AI could help</button>
+          <button class="choice-card" type="button" data-choice data-result="We'll help strengthen your business proposition and pitching so opportunity becomes a clearer path to growth.">I need to turn an idea into a stronger business proposition</button>
+        </div>
+        <p class="form-success" data-choice-result style="margin-top:1.5rem"></p>
+        <div class="btn-row reveal">
+          <a class="btn btn-copper" href="#health-check">Start My Business Health Check</a>
+          <a class="btn btn-outline" href="contact.html">Tell Us Your Challenge</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="health-check">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Flagship SME entry</p>
+          <h2>NOMBE AI Business Health Check</h2>
+          <p class="lead" style="margin-top:1rem">Where could AI actually help your business?</p>
+          <p class="muted" style="margin-top:1rem">The diagnostic considers strategy, customers, marketing, operations, administration, information, people, technology and risk. You receive a NOMBE AI Opportunity Map.</p>
+          <div class="map-cats" style="margin-top:1.5rem">
+            <div class="map-cat"><strong>Quick Wins</strong><span class="muted">Immediate, low-friction opportunities.</span></div>
+            <div class="map-cat"><strong>30–90 Day Priorities</strong><span class="muted">Focused implementation windows.</span></div>
+            <div class="map-cat"><strong>Strategic Opportunities</strong><span class="muted">Longer-horizon value creation.</span></div>
+            <div class="map-cat"><strong>Defer / Low Value</strong><span class="muted">What to leave alone for now.</span></div>
+          </div>
+        </div>
+        <div class="reveal">
+          <ul class="health-dims" aria-label="Health check dimensions">
+            <li>Strategy</li>
+            <li>Customers</li>
+            <li>Marketing</li>
+            <li>Operations</li>
+            <li>Administration</li>
+            <li>Information</li>
+            <li>People</li>
+            <li>Technology</li>
+            <li>Risk</li>
+          </ul>
+          <div class="form-success" data-health-success>Thank you. NOMBE will be in touch about your Business Health Check.</div>
+          <form data-health-form style="margin-top:1.75rem;display:grid;gap:1rem">
+            <div class="form-grid two">
+              <div class="field"><label for="hc-name">Name</label><input id="hc-name" name="name" required autocomplete="name" /></div>
+              <div class="field"><label for="hc-org">Business</label><input id="hc-org" name="organization" required /></div>
+            </div>
+            <div class="form-grid two">
+              <div class="field"><label for="hc-email">Email</label><input id="hc-email" type="email" name="email" required autocomplete="email" /></div>
+              <div class="field"><label for="hc-phone">WhatsApp / Phone</label><input id="hc-phone" name="phone" autocomplete="tel" /></div>
+            </div>
+            <div class="field"><label for="hc-challenge">Brief description of your challenge</label><textarea id="hc-challenge" name="challenge" required></textarea></div>
+            <button class="btn btn-primary" type="submit">Start My Business Health Check</button>
+          </form>
+          <div class="whatsapp-card">
+            <div>
+              <strong style="color:var(--deep-forest)">Prefer WhatsApp?</strong>
+              <p class="muted" style="margin:0">Message NOMBE directly for SME support.</p>
+            </div>
+            <a class="btn btn-outline" href="https://wa.me/" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container reveal">
+        <h2>Practical AI. Real business.</h2>
+        <p>NOMBE SME is built for Zimbabwean business owners who want clarity — not hype.</p>
+        <div class="btn-row">
+          <a class="btn btn-copper" href="contact.html">Tell NOMBE</a>
+          <a class="btn btn-outline-light" href="insights.html">NOMBE Practical insights</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/logo-nav.png" alt="NOMBE" />
+          <p>Intelligence for African Growth. Born in Zimbabwe. Built for Africa.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Practices</h4>
+          <a href="sme.html">SME</a>
+          <a href="process.html">Process</a>
+          <a href="advisory.html">Advisory</a>
+          <a href="creative.html">Creative</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="insights.html">Insights</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="contact.html">Tell Us Your Challenge</a>
+          <a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp Business</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> NOMBE. Website by Nkosinathi Sibanda &amp; Tinotenda Sibanda. All rights reserved.</span>
+        <span>We don't start with AI. We start with the problem.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cookie-bar" role="dialog" aria-label="Cookie notice">
+    <p>We use essential cookies to improve your experience.</p>
+    <button class="btn btn-copper" type="button" data-cookie-accept>Accept</button>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

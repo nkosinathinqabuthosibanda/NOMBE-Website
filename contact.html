@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="Nkosinathi Sibanda, Tinotenda Sibanda" />
+  <title>Contact NOMBE | What Could Work Better?</title>
+  <meta name="description" content="Tell NOMBE about your challenge — SME support, process improvement, advisory, or creative storytelling." />
+  <link rel="icon" href="assets/images/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html" aria-label="NOMBE home">
+        <img src="assets/images/logo-nav.png" alt="NOMBE" />
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="sme.html" data-nav>SME</a>
+        <a href="process.html" data-nav>Process</a>
+        <a href="advisory.html" data-nav>Advisory</a>
+        <a href="creative.html" data-nav>Creative</a>
+        <a href="insights.html" data-nav>Insights</a>
+        <a href="about.html" data-nav>About</a>
+        <div class="nav-cta"><a class="btn btn-primary" href="contact.html">Tell Us Your Challenge</a></div>
+      </nav>
+      <a class="btn btn-primary nav-cta-desktop" href="contact.html">Tell Us Your Challenge</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1>What could work better?</h1>
+        <p class="lead">Tell NOMBE about the challenge you're facing. We'll help you find the most relevant pathway.</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container" style="max-width:860px">
+        <div class="form-success" data-form-success>Thank you. NOMBE has received your message and will respond shortly.</div>
+
+        <p class="eyebrow">I am here because…</p>
+        <div class="intent-grid" role="radiogroup" aria-label="Reason for contact">
+          <div class="intent-option">
+            <input type="radio" name="intent" id="intent-sme" value="sme" form="contact-form" />
+            <label for="intent-sme">I run an SME</label>
+          </div>
+          <div class="intent-option">
+            <input type="radio" name="intent" id="intent-process" value="process" form="contact-form" />
+            <label for="intent-process">I want to improve a process</label>
+          </div>
+          <div class="intent-option">
+            <input type="radio" name="intent" id="intent-advisory" value="advisory" form="contact-form" />
+            <label for="intent-advisory">We need AI / innovation strategy support</label>
+          </div>
+          <div class="intent-option">
+            <input type="radio" name="intent" id="intent-story" value="story" form="contact-form" />
+            <label for="intent-story">We need help telling our story</label>
+          </div>
+          <div class="intent-option">
+            <input type="radio" name="intent" id="intent-edu" value="education" form="contact-form" />
+            <label for="intent-edu">I represent an education institution</label>
+          </div>
+          <div class="intent-option">
+            <input type="radio" name="intent" id="intent-ngo" value="ngo" form="contact-form" />
+            <label for="intent-ngo">I represent an NGO / development organization</label>
+          </div>
+          <div class="intent-option">
+            <input type="radio" name="intent" id="intent-creative" value="creative" form="contact-form" />
+            <label for="intent-creative">I want to explore a creative partnership</label>
+          </div>
+          <div class="intent-option">
+            <input type="radio" name="intent" id="intent-other" value="other" form="contact-form" checked />
+            <label for="intent-other">Something else</label>
+          </div>
+        </div>
+
+        <form id="contact-form" data-contact-form>
+          <div class="form-grid two">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" required autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="organization">Organization</label>
+              <input id="organization" name="organization" autocomplete="organization" />
+            </div>
+            <div class="field">
+              <label for="role">Role</label>
+              <input id="role" name="role" autocomplete="organization-title" />
+            </div>
+            <div class="field">
+              <label for="country">Country</label>
+              <input id="country" name="country" autocomplete="country-name" />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" type="email" name="email" required autocomplete="email" />
+            </div>
+            <div class="field">
+              <label for="phone">Phone / WhatsApp</label>
+              <input id="phone" name="phone" autocomplete="tel" />
+            </div>
+          </div>
+          <div class="field" style="margin-top:1rem">
+            <label for="challenge">Brief description of the challenge</label>
+            <textarea id="challenge" name="challenge" required placeholder="What could work better?"></textarea>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-copper" type="submit">Tell NOMBE</button>
+            <a class="btn btn-outline" href="https://calendly.com/" target="_blank" rel="noopener">Book a conversation</a>
+          </div>
+          <p class="form-note">By submitting, you agree to be contacted about your enquiry. We treat your information with care.</p>
+        </form>
+
+        <div class="whatsapp-card">
+          <div>
+            <strong style="color:var(--deep-forest)">SME? Message us on WhatsApp</strong>
+            <p class="muted" style="margin:0">Fast, practical contact for Zimbabwean business owners.</p>
+          </div>
+          <a class="btn btn-primary" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp Business</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/logo-nav.png" alt="NOMBE" />
+          <p>Intelligence for African Growth.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Practices</h4>
+          <a href="sme.html">SME</a>
+          <a href="process.html">Process</a>
+          <a href="advisory.html">Advisory</a>
+          <a href="creative.html">Creative</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="insights.html">Insights</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> NOMBE. Website by Nkosinathi Sibanda &amp; Tinotenda Sibanda. All rights reserved.</span>
+        <span>Tell NOMBE.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cookie-bar" role="dialog" aria-label="Cookie notice">
+    <p>We use essential cookies to improve your experience.</p>
+    <button class="btn btn-copper" type="button" data-cookie-accept>Accept</button>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
